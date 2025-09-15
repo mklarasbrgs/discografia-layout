@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Músicas - MusicHub</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-music"></i>
+                <span>MusicHub</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="../index.html" class="nav-link">
+                        <i class="fas fa-home"></i> Início
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="./musicos.html" class="nav-link">
+                        <i class="fas fa-users"></i> Músicos
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="./musicas.html" class="nav-link active">
+                        <i class="fas fa-music"></i> Músicas
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="./discos.html" class="nav-link">
+                        <i class="fas fa-compact-disc"></i> Discos
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="./instrumentos.html" class="nav-link">
+                        <i class="fas fa-guitar"></i> Instrumentos
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="page-header">
+            <h1 class="page-title">
+                <i class="fas fa-music"></i>
+                Gerenciar Músicas
+            </h1>
+            <button class="btn-primary" onclick="toggleForm()">
+                <i class="fas fa-plus"></i> Cadastrar Música
+            </button>
+        </div>
+
+        <div class="form-container" id="form-container">
+            <form class="form-card" id="musica-form">
+                <h2 class="form-title">Cadastrar Música</h2>
+                
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="titulo">Título da Música</label>
+                        <input type="text" id="titulo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="artista">Artista</label>
+                        <input type="text" id="artista" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="duracao">Duração</label>
+                        <input type="text" id="duracao" placeholder="Ex: 3:45" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="genero">Gênero</label>
+                        <select id="genero" required>
+                            <option value="">Selecione...</option>
+                            <option value="Rock">Rock</option>
+                            <option value="Pop">Pop</option>
+                            <option value="Jazz">Jazz</option>
+                            <option value="Blues">Blues</option>
+                            <option value="Classical">Clássico</option>
+                            <option value="Folk">Folk</option>
+                            <option value="Electronic">Eletrônico</option>
+                            <option value="Hip-Hop">Hip-Hop</option>
+                            <option value="Country">Country</option>
+                            <option value="Reggae">Reggae</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="album">Álbum</label>
+                        <input type="text" id="album">
+                    </div>
+                    <div class="form-group">
+                        <label for="ano">Ano de Lançamento</label>
+                        <input type="number" id="ano" min="1900" max="2030">
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" onclick="toggleForm()">Cancelar</button>
+                    <button type="submit" class="btn-primary">Salvar Música</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="list-container">
+            <div class="list-header">
+                <h2>Músicas Cadastradas</h2>
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Buscar músicas..." onkeyup="filtrarMusicas(this.value)">
+                </div>
+            </div>
+            <div class="cards-grid" id="musicas-list">
+                <div class="empty-state">
+                    <i class="fas fa-music"></i>
+                    <h3>Nenhuma música cadastrada</h3>
+                    <p>Clique em "Cadastrar Música" para adicionar a primeira.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/musicas.js"></script>
+</body>
+</html>

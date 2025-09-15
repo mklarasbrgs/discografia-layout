@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MusicHub - Gerenciamento Musical</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-music"></i>
+                <span>MusicHub</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="./index.html" class="nav-link active">
+                        <i class="fas fa-home"></i> Início
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="./paginas/musicos.html" class="nav-link">
+                        <i class="fas fa-users"></i> Músicos
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="./paginas/musicas.html" class="nav-link">
+                        <i class="fas fa-music"></i> Músicas
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="./paginas/discos.html" class="nav-link">
+                        <i class="fas fa-compact-disc"></i> Discos
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="./paginas/instrumentos.html" class="nav-link">
+                        <i class="fas fa-guitar"></i> Instrumentos
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="hero-section">
+            <h1 class="hero-title">
+                Bem-vindo ao <span class="gradient-text">MusicHub</span>
+            </h1>
+            <p class="hero-subtitle">
+                Gerencie sua coleção musical de forma profissional. Cadastre músicos, músicas, discos e instrumentos em um só lugar.
+            </p>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card blue">
+                <div class="stat-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <div class="stat-content">
+                    <div class="stat-number" id="musicos-count">0</div>
+                    <div class="stat-label">Músicos</div>
+                </div>
+                <a href="./paginas/musicos.html" class="stat-link">
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="stat-card purple">
+                <div class="stat-icon">
+                    <i class="fas fa-music"></i>
+                </div>
+                <div class="stat-content">
+                    <div class="stat-number" id="musicas-count">0</div>
+                    <div class="stat-label">Músicas</div>
+                </div>
+                <a href="./paginas/musicas.html" class="stat-link">
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="stat-card pink">
+                <div class="stat-icon">
+                    <i class="fas fa-compact-disc"></i>
+                </div>
+                <div class="stat-content">
+                    <div class="stat-number" id="discos-count">0</div>
+                    <div class="stat-label">Discos</div>
+                </div>
+                <a href="./paginas/discos.html" class="stat-link">
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="stat-card green">
+                <div class="stat-icon">
+                    <i class="fas fa-guitar"></i>
+                </div>
+                <div class="stat-content">
+                    <div class="stat-number" id="instrumentos-count">0</div>
+                    <div class="stat-label">Instrumentos</div>
+                </div>
+                <a href="./paginas/instrumentos.html" class="stat-link">
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="features-section">
+            <h2 class="section-title">Funcionalidades</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-user-plus"></i>
+                    <h3>Cadastro de Músicos</h3>
+                    <p>Registre informações completas dos músicos, incluindo dados pessoais e endereços.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-music"></i>
+                    <h3>Catálogo de Músicas</h3>
+                    <p>Organize seu repertório musical com detalhes como gênero, duração e informações do artista.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-compact-disc"></i>
+                    <h3>Coleção de Discos</h3>
+                    <p>Mantenha registro de álbuns e discos com informações detalhadas de lançamento.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-guitar"></i>
+                    <h3>Inventário de Instrumentos</h3>
+                    <p>Controle seu equipamento musical com especificações técnicas e estado de conservação.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="./js/main.js"></script>
+</body>
+</html>

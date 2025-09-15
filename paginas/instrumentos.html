@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instrumentos - MusicHub</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-music"></i>
+                <span>MusicHub</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="../index.html" class="nav-link">
+                        <i class="fas fa-home"></i> Início
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="./musicos.html" class="nav-link">
+                        <i class="fas fa-users"></i> Músicos
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="./musicas.html" class="nav-link">
+                        <i class="fas fa-music"></i> Músicas
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="./discos.html" class="nav-link">
+                        <i class="fas fa-compact-disc"></i> Discos
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="./instrumentos.html" class="nav-link active">
+                        <i class="fas fa-guitar"></i> Instrumentos
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="page-header">
+            <h1 class="page-title">
+                <i class="fas fa-guitar"></i>
+                Gerenciar Instrumentos
+            </h1>
+            <button class="btn-primary" onclick="toggleForm()">
+                <i class="fas fa-plus"></i> Cadastrar Instrumento
+            </button>
+        </div>
+
+        <div class="form-container" id="form-container">
+            <form class="form-card" id="instrumento-form">
+                <h2 class="form-title">Cadastrar Instrumento</h2>
+                
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="nome">Nome do Instrumento</label>
+                        <input type="text" id="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="tipo">Tipo</label>
+                        <select id="tipo" required>
+                            <option value="">Selecione...</option>
+                            <option value="Cordas">Cordas</option>
+                            <option value="Sopro">Sopro</option>
+                            <option value="Percussão">Percussão</option>
+                            <option value="Teclas">Teclas</option>
+                            <option value="Eletrônico">Eletrônico</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="marca">Marca</label>
+                        <input type="text" id="marca" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="modelo">Modelo</label>
+                        <input type="text" id="modelo">
+                    </div>
+                    <div class="form-group">
+                        <label for="ano">Ano de Fabricação</label>
+                        <input type="number" id="ano" min="1900" max="2030">
+                    </div>
+                    <div class="form-group">
+                        <label for="condicao">Condição</label>
+                        <select id="condicao" required>
+                            <option value="">Selecione...</option>
+                            <option value="Novo">Novo</option>
+                            <option value="Excelente">Excelente</option>
+                            <option value="Bom">Bom</option>
+                            <option value="Regular">Regular</option>
+                            <option value="Precisa de Reparo">Precisa de Reparo</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" onclick="toggleForm()">Cancelar</button>
+                    <button type="submit" class="btn-primary">Salvar Instrumento</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="list-container">
+            <div class="list-header">
+                <h2>Instrumentos Cadastrados</h2>
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Buscar instrumentos..." onkeyup="filtrarInstrumentos(this.value)">
+                </div>
+            </div>
+            <div class="cards-grid" id="instrumentos-list">
+                <div class="empty-state">
+                    <i class="fas fa-guitar"></i>
+                    <h3>Nenhum instrumento cadastrado</h3>
+                    <p>Clique em "Cadastrar Instrumento" para adicionar o primeiro.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/instrumentos.js"></script>
+</body>
+</html>
